@@ -72,6 +72,8 @@ java -cp bin MenuInterativo
 ![Saída do Roteiro de Testes](docs/console.jpg)
 
 ---
+## 📄 Documentação 
+**[Acessar Relatório Técnico (PDF)](docs/Relatorio%20Gerenciamento%20Escolar%20em%20Java%20-%20Leonardo%20Schaffer%20Mota%20RA_%20766148.pdf)** | 📐 **[Ver Diagrama UML](docs/Diagrama%20de%20Classes%20UML%20%E2%80%94%20Sistema%20de%20Gerenciamento%20Escolar.drawio.pdf)**
 
 ## 👥 Integrantes
 
