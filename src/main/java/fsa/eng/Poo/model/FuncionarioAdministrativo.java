@@ -3,7 +3,7 @@ package fsa.eng.Poo.model;
 public class FuncionarioAdministrativo extends Pessoa{
     private String cargo;
 
-    public FuncionarioAdministrativo(int id, String nome, String email, double salario, String cargo) {
+    public FuncionarioAdministrativo(int id, String nome, String email, String cargo) {
         super(id, nome, email );
         this.cargo = cargo;
     }

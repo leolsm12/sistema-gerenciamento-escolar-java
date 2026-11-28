@@ -15,8 +15,7 @@ public class Main {
         Aluno aluno3 = new Aluno(3, "Mariana Silva", "mariana.silva@escola.edu.br", "202603");
 
         Professor prof = new Professor(10, "Fábio Ribeiro", "fabio.ribeiro@escola.edu.br", "Mestre", 8500.00);
-        FuncionarioAdministrativo func = new FuncionarioAdministrativo(20, "Roberto Almeida", "roberto.sec@escola.edu.br",3500.00,
-                "Secretário Acadêmico");
+        FuncionarioAdministrativo func = new FuncionarioAdministrativo(20, "Roberto Almeida", "roberto.sec@escola.edu.br",                       "Secretário Acadêmico");
 
         Disciplina disciplinaPOO = new Disciplina("POO101", "Programação Orientada a Objetos em Java", 80);
         System.out.println("Disciplina criada: " + disciplinaPOO.getResumo());

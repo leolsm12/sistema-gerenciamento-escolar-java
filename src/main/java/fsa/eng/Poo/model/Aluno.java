@@ -21,7 +21,7 @@ public class Aluno extends Pessoa {
         }
         this.notas.add(nota);
     }
-    // Sobrecarga de método (opcional no edital que valoriza a entrega)
+    
     public void adicionarNota(double... novasNotas) throws IllegalAccessException {
         for (double nota : novasNotas) {
             adicionarNota(nota);
@@ -56,7 +56,7 @@ public class Aluno extends Pessoa {
         this.matricula = matricula;
     }
 
-    //TODO: Documentar no relatório o uso de Collections.unmodifiableList() como proteção de encapsulamento (impede modificação externa da lista de notas sem passar pela validação de 0 a 10).
+
     public List<Double> getNotas() {
         return Collections.unmodifiableList(notas);
     }

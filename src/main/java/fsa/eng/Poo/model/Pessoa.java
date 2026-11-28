@@ -8,8 +8,8 @@ public abstract class Pessoa {
 
     public Pessoa(int id, String nome, String email) {
         this.id = id;
-        setNome(nome);
-        setEmail(email);
+        this.nome = nome;
+        this.email = email;
     }
 
     // Método concreto usando 'this'

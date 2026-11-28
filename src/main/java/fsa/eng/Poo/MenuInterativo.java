@@ -61,7 +61,7 @@ public class MenuInterativo {
 
     private static void carregarDadosIniciais() {
         Professor prof = new Professor(10, "Fábio Ribeiro", "fabio@escola.edu.br", "Mestre", 8500.00);
-        FuncionarioAdministrativo func = new FuncionarioAdministrativo(20, "Roberto Almeida", "roberto@escola.edu.br", 3500.00, "Secretário");
+        FuncionarioAdministrativo func = new FuncionarioAdministrativo(20, "Roberto Almeida", "roberto@escola.edu.br",  "Secretário");
         Aluno alunoBase = new Aluno(1, "Ana Beatriz", "ana@escola.edu.br", "RA202601");
 
         pessoas.add(prof);

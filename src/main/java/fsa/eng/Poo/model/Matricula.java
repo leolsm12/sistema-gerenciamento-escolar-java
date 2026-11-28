@@ -20,8 +20,8 @@ public class Matricula {
         this.situacao = "EM CURSO";
     }
 
-    // TODO: Documentar no relatório o uso de sobrecarga de construtores e encadeamento com 'this(aluno, turma)', reaproveitando as validações do construtor principal sem duplicar código.
-    // Sobrecarga de construtor: permite iniciar matrícula já com notas lançadas
+
+
     public Matricula(Aluno aluno, Turma turma, List<Double> notasIniciais) throws IllegalAccessException {
         this(aluno, turma); // Reaproveita o construtor principal com 'this()'
         if (notasIniciais != null) {
